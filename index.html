@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <script src="fetch.js" defer></script> 
+</head>
+
+
+
+<body>
+
+    <!-- Bank & Work & Select -->
+    <div class="container">
+        <div class="row text-center mt-4">
+
+            <!-- Loan -->
+            <div class="col-4 ">
+                <div class="card border-4 card-top">
+                    <div class="card-body">
+                        <p>Bank</p>
+                        <img src="banking.png"
+                            alt="place" width="180" height="180">
+                        <p >Balance: <span id="bankMoney">0</span> ￥</p>
+                        <p id="currentLoan" style="display: none;">Loan: <span id="loanMoney">0</span> ￥</p>
+                        <button class="w-75 " type="button" id="loan_btn">Loan!</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Work -->
+            <div class="col-4">
+                <div class="card border-4 card-top">
+                    <div class="card-body">
+                        <p>Worksite</p>
+                        <img src="working.png"
+                            alt="place" width="180" height="180">
+                        <p><span id="workMoney">0</span> ￥</p>
+                        <button class="w-25 " type="button" id="bank_money_btn">Bank!</button>
+                        <button class="w-25 " type="button" id="work_money_btn">Work!</button>
+                        <button class="w-75 mt-2" type="button" id="repay_btn" style="display: none;">Repay Loan!</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Browse -->
+            <div class="col-4">
+                <div class="card border-4 card-top">
+                    <div class="card-body">
+                        <p>Browse Laptops</p>
+                        <div class="dropdown">
+                            <button class="btn btn-light border border-2 btn-secondary dropdown-toggle" type="button"
+                                data-bs-toggle="dropdown" id="dropdownButton">
+                                Select option
+                            </button>
+                            <ul id="droppingDown" class="dropdown-menu bg-light">
+                            </ul>
+                        </div>
+                        <br>
+                        <b>Features:</b>
+                        <p><span id="laptopFeatures">placeholder features</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+
+        <!-- Laptop Info -->
+        <div class="row mt-4 ">
+            <div class="col text-center">
+                <div class="card border-4">
+                    <div class="card-body">
+                        <div class="row">
+                            <!-- IMG -->
+                            <div class="col-4">
+                                <img id="laptopImg" src="" alt="laptop" width="250" height="250"></span>
+                            </div>
+
+                            <!-- NAME & DESC -->
+                            <div class="col-5">
+                                <h1 id="laptopName">Placeholder navn</h1>
+                                <br>
+                                <p id="laptopInfo">Placeholder brødtekst</p>
+                            </div>
+
+                            <!-- PRICE & BUY -->
+                            <div class="col-3">
+                                <h1><span id="laptopPrice">0</span> ￥</h1>
+                                <button class="w-50 " type="button" id="buy_btn">Buy now!</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+
+        <!-- Bootstrap -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
